@@ -1,5 +1,4 @@
 
-        /* Alap beállítások */
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #ffffff;
@@ -8,37 +7,33 @@
             color: #333;
         }
 
-        /* Főcím (Algoritmusok) */
         h1 {
-            font-weight: 300; /* Vékony betűvastagság */
-            color: #7a7a7a;   /* Szürke szín */
+            font-weight: 300;
+            color: #7a7a7a;   
             font-size: 32px;
             margin-bottom: 25px;
             margin-top: 0;
         }
 
-        /* Dobozok közös stílusa */
         .box {
             border-radius: 4px;
             margin-bottom: 20px;
-            overflow: hidden; /* Hogy a fejléc sarkai is kerekítve legyenek */
+            overflow: hidden; 
             border-width: 1px;
             border-style: solid;
         }
 
-        /* Doboz fejléc közös stílusa */
         .box-header {
             padding: 10px 15px;
-            font-weight: 700; /* Vastag betű */
+            font-weight: 700; 
             font-size: 14px;
             display: flex;
             align-items: center;
-            gap: 10px; /* Távolság az ikon és a szöveg között */
+            gap: 10px; 
         }
 
-        /* Doboz tartalom közös stílusa */
         .box-body {
-            background-color: #ffffff; /* Fehér háttér a szöveg alatt */
+            background-color: #ffffff; 
             padding: 15px;
             font-size: 14px;
             line-height: 1.5;
@@ -52,22 +47,20 @@
             margin-bottom: 0;
         }
 
-        /* --- Információs doboz (Kék) specifikus stílusok --- */
         .info-box {
-            border-color: #4dbbdd; /* Kék keret */
+            border-color: #4dbbdd; 
         }
 
         .info-box .box-header {
-            background-color: #e0f6fb; /* Világoskék háttér */
+            background-color: #e0f6fb; 
             color: #333;
         }
 
         .info-box .icon {
-            color: #17a2b8; /* Az ikon színe kék */
+            color: #17a2b8; 
             font-size: 16px;
         }
 
-        /* Kód kiemelés (unittest) */
         code {
             background-color: #f5f5f5;
             border: 1px solid #e3e3e3;
@@ -78,22 +71,20 @@
             font-size: 90%;
         }
 
-        /* --- Figyelmeztető doboz (Narancs) specifikus stílusok --- */
         .warning-box {
-            border-color: #f0ad4e; /* Narancs keret */
+            border-color: #f0ad4e;
         }
 
         .warning-box .box-header {
-            background-color: #fff3e0; /* Világos narancs/bézs háttér */
+            background-color: #fff3e0; 
             color: #333;
         }
 
         .warning-box .icon {
-            color: #f0ad4e; /* Az ikon színe narancs */
+            color: #f0ad4e;
             font-size: 16px;
         }
 
-        /* Lista stílus */
         ul {
             margin: 0;
             padding-left: 20px;
